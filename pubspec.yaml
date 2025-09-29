@@ -1,0 +1,45 @@
+name: gemzon
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  camera: ^0.10.5+6
+  http: ^1.1.2
+  carousel_slider: ^4.0.0
+  shared_preferences: ^2.0.12
+  flutter_xlider: ^3.5.0
+  image: ^4.1.3
+  flutter_switch: ^0.3.2
+  flutter_blue: ^0.8.0
+  flutter_bluetooth_serial: ^0.3.2
+  scoped_model: ^2.0.0-nullsafety.0
+
+  # ... (other dependencies)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/Capture.PNG
+    - assets/images/Gem4.png
+    - assets/images/Gem2.jpg
+    - assets/images/Gem3.png
+    - assets/images/Gem5.png
+    - assets/images/Gem6.png
+    - assets/images/Gem7.png
+    - assets/images/Gem8.png
+    - assets/images/Gem9.jpg
+    - assets/images/Gem10.png
+    - assets/images/profile.png
